@@ -12,7 +12,7 @@ GROUP BY
     EXTRACT(YEAR  FROM a.data_entrega),
     EXTRACT(MONTH FROM a.data_entrega),
     e.nome
-ORDER B
+ORDER BY
     ano,
     mes,
     especie;

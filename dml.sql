@@ -285,4 +285,4 @@ SELECT
     ])[((i - 1) % 8) + 1],
     TIMESTAMP '2025-01-01' + ((i % 730) || ' days')::interval,
     ((i % 450) + 50)::numeric
-FROM generate_series(1, 8000) AS i
+FROM generate_series(1, 8000) AS i;
