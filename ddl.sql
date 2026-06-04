@@ -118,7 +118,7 @@ CREATE INDEX idx_resgate_data     ON solicitacao_resgate(data_solicitacao);
 CREATE INDEX idx_resgate_data_mes ON solicitacao_resgate(DATE_TRUNC('month', data_solicitacao));
 
 CREATE TABLE denuncia (
-    id_denuncia            SERIAL       PRIMARY KEY,
+    id_denuncia            SERIAL       PRIMARY KEY
     id_cidadao             INT          NOT NULL REFERENCES cidadao(id_cidadao),
     id_endereco_ocorrencia INT          NOT NULL REFERENCES endereco(id_endereco),
     id_funcionario_resp    INT          REFERENCES funcionario(id_funcionario) ON DELETE SET NULL,
